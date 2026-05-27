@@ -11,7 +11,7 @@ const {
 
 const { Player } = require("discord-player");
 
-const TOKEN = process.env.DISCORD_TOKEN;
+const TOKEN = process.env.TOKEN;
 const CLIENT_ID = process.env.CLIENT_ID;
 const PREFIX = process.env.PREFIX || ".";
 
